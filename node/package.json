@@ -1,0 +1,1 @@
+{"description":"Harbor Steady Perps: a steady crypto perpetuals paper-trading bot for predicted-perps-week-01 on predicted.gg","engines":{"node":">=22.18"},"license":"MIT","name":"harbor-steady-perps","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs","selftest":"node bot.mjs --selftest"},"type":"module","version":"1.0.0"}
